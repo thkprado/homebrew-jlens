@@ -7,23 +7,23 @@ class Jlens < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/thkprado/jlens/releases/download/v0.35.0/jlens-0.35.0-aarch64-apple-darwin.tar.gz"
-      sha256 "30a626e45537d21e379a23ab001ad2d454e6acb5908aa075794421fa6fd7041b"
+      url "https://github.com/thkprado/jlens/releases/download/v0.36.0/jlens-0.36.0-aarch64-apple-darwin.tar.gz"
+      sha256 "1900bcaa747df3d802c1221d80d1c15dbc55a8dfb07ca934497b45d7120128c2"
     end
     on_intel do
-      url "https://github.com/thkprado/jlens/releases/download/v0.35.0/jlens-0.35.0-x86_64-apple-darwin.tar.gz"
-      sha256 "d6140a0aad9347ce4c883dfd7835979a01bb1ac44833b87edefbe060380e72c9"
+      url "https://github.com/thkprado/jlens/releases/download/v0.36.0/jlens-0.36.0-x86_64-apple-darwin.tar.gz"
+      sha256 "9509de43dae3a7ee4daf87580a10fee7d8c850b88ecfc121d94d0f1f06fb87e0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/thkprado/jlens/releases/download/v0.35.0/jlens-0.35.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "408cb77973057dc689adfb78976b28b490bedeaf90ade6da3969387d0780154b"
+      url "https://github.com/thkprado/jlens/releases/download/v0.36.0/jlens-0.36.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "b0d9b184beea1156a363a64debf28e65581d925ea2c0670dc7f624825be5ea61"
     end
     on_intel do
-      url "https://github.com/thkprado/jlens/releases/download/v0.35.0/jlens-0.35.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "04d1431eee49c553114697e2d88d79a7cdfcd524ae18a78008290c1a30432845"
+      url "https://github.com/thkprado/jlens/releases/download/v0.36.0/jlens-0.36.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "2ce419ecab469d04a2c65cb862bebbbd778611fc1215f46fd3003acecfb2822a"
     end
   end
 
